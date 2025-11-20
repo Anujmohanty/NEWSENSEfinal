@@ -1,0 +1,36 @@
+/node_modules
+news_sense/backend/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+
+# Local app data
+local_user_data.json
+fl_counter.json
+blended_scores.json
+cache.json
+global_model.json
+
+# Server logs
+*.log
+
+# Node modules
+node_modules/
+
+# Frontend build
+frontend/build/
+frontend/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
